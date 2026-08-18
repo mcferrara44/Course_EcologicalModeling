@@ -430,7 +430,16 @@ div.tocify {
       <a href="00-computer-setup.html">Computer setup</a>
     </li>
     <li>
-      <a href="00-E-git-intro.html">Git Intro</a>
+      <a href="00-A-R-intro.html">Introduction to R and RStudio</a>
+    </li>
+    <li>
+      <a href="00-B-Rmarkdown-intro.html">Introduction to Rmarkdown</a>
+    </li>
+    <li>
+      <a href="00-E-git-intro.html">Git</a>
+    </li>
+    <li>
+      <a href="00-D-tidyr.html">Coding crash course</a>
     </li>
   </ul>
 </li>
@@ -589,21 +598,25 @@ GitHub repository</a>. The main landing page is found in the file
 because being able to document reproducible analyses is a valuable skill
 that is becoming nearly required for today’s ecologists. As analyses
 become more complex and specialized, code review, in addition to open
-access to data, is likely to become a regular aspect of formal and
-informal scientific review. Documenting your analyses in R markdown with
-RStudio is a (relatively) painless way to ensure that you (and your
-reviewers) understand how you obtained and analyzed your data even after
-months of putting a project “on the back burner”. Therefore, we hope
-that you will find this additional class requirement useful even as it
-introduces a bit more cognitive burden.</p>
-<p>You have two options for editing the content of the course
+access to data, is becoming a regular aspect of formal and informal
+scientific review. Documenting your analyses in R markdown with RStudio
+is a (relatively) painless way to ensure that you (and your reviewers)
+understand how you obtained and analyzed your data even after months of
+putting a project “on the back burner”. Therefore, we hope that you will
+find this additional class requirement useful even as it introduces a
+bit more cognitive burden.</p>
+<p>You have three options for editing the content of the course
 webpage:</p>
 <ol style="list-style-type: decimal">
 <li>Use git on your computer to interface with the files on GitHub.</li>
-<li>Download the .Rmd files from GitHub, edit them on your computer and
-email them to Jes.</li>
+<li>Edit files on GitHub online.</li>
+<li>(Worst option) Download the .Rmd files from GitHub, edit them on
+your computer and email them to Dr. Roberts.</li>
 </ol>
-<!-- Today we will learn option 2 and there will be an optional session on Wednesday of Week 2 for anyone who wishes to learn how to use git for option 1. These two options are summarized on the [Editing the Course Website](file:///C:/Users/jrcoyle/Documents/Stanford/BIO202/GitHub/00-computer-setup.html#editing_the_course_website) section of the Computer Setup page on the course website. -->
+<p>Here, we will learn option 3, and you can learn about options 1 and 2
+on the <a
+href="https://livinglandscapes.github.io/Course_EcologicalModeling/00-computer-setup.html">Computer
+Setup page</a> on the course website.</p>
 <div id="downloading-files-from-github" class="section level4">
 <h4>Downloading files from GitHub</h4>
 <p>Go to the <a
@@ -621,18 +634,6 @@ that your browser will attempt to append) and save it somewhere useful
 on your computer (e.g. the folder you have made for this class, not
 Downloads or Desktop). Find the file on your computer and open it. It
 should open in RStudio.</p>
-<blockquote>
-<p><strong>Exercise:</strong></p>
-<p>Compare the contents of the .Rmd file to what you see on the course
-website: <a
-href="http://fukamilab.github.io/BIO202/00-example-lesson.html"
-class="uri">http://fukamilab.github.io/BIO202/00-example-lesson.html</a>
-.</p>
-<ul>
-<li>What is the same?</li>
-<li>What is different?</li>
-</ul>
-</blockquote>
 </div>
 </div>
 <div id="structure-of-a-rmd-document" class="section level3">
@@ -810,19 +811,10 @@ markdown can also automatically number and caption your figures and
 tables. The <a
 href="https://cran.r-project.org/web/packages/captioner/vignettes/using_captioner.html"><code>captioner</code></a>
 package is particularly useful for this.</p>
-<blockquote>
-<p><strong>Exercise:</strong></p>
-<ol style="list-style-type: decimal">
-<li>Add a new section to the example lesson Rmd document with
-markdown-formatted text and a new R code chunk. Render the document
-again.</li>
-<li>Open the html file with your web browser to see what your changes
-would look like online. How does what you see differ from what is shown
-at <a href="https://fukamilab.github.io/BIO202/00-example-lesson.html"
-class="uri">https://fukamilab.github.io/BIO202/00-example-lesson.html</a>
-?</li>
-</ol>
-</blockquote>
+<!-- > **Exercise:** -->
+<!-- > -->
+<!-- > 1. Add a new section to the example lesson Rmd document with markdown-formatted text and a new R code chunk. Render the document again. -->
+<!-- > 2. Open the html file with your web browser to see what your changes would look like online. How does what you see differ from what is shown at https://fukamilab.github.io/BIO202/00-example-lesson.html ? -->
 </div>
 </div>
 

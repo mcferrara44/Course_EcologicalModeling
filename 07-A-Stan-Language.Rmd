@@ -1,0 +1,36 @@
+---
+layout: topic
+title: "Stan Language Primer"
+output: 
+  html_document:
+    code_folding: hide
+---
+
+```{r include = FALSE}
+
+# This code block sets up the r session when the page is rendered to html
+# include = FALSE means that it will not be included in the html document
+
+# Write every code block to the html document 
+knitr::opts_chunk$set(echo = TRUE)
+
+# Write the results of every code block to the html document 
+knitr::opts_chunk$set(eval = TRUE)
+
+# Set the web address where R will look for files from this repository
+# Do not change this address
+repo_url <- "https://raw.githubusercontent.com/LivingLandscapes/Course_EcologicalModeling/master/"
+
+# Suppress warnings and messages
+knitr::opts_chunk$set(warning = FALSE, message = FALSE) 
+
+# Force text wrapping in code blocks
+knitr::opts_chunk$set(tidy.opts = list(width.cutoff = 60), tidy = TRUE)
+
+```
+
+## Overview
+
+Up until now, we've used the 'brms' package to do all our Bayesian analyses. But 'brms' uses the Stan language for Bayesian analysis and conveniently does all the Stan coding in the background. However, it's useful to have at least a basic understanding of how Stan works because 1) you may need to customize your Bayesian models beyond what 'brms' can easily do and 2) you should realize how much we owe Paul Berkner for creating 'brms'!!
+
+For today's lab, we'll practice creating simple linear regressions and linear mixed models (random intercept only) in the Stan language. Here's the [Rscript](https://github.com/LivingLandscapes/Course_EcologicalModeling/raw/refs/heads/master/code/11-A-Stan-Language-exercise-code.R) to get you started.

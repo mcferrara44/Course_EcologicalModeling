@@ -66,6 +66,10 @@ navbar:
           href: 06-A-Hierarchical-Generalized-Additive-Models.html
         - text: "Homework 5"
           href: 06-B-Homework-05.html
+    - text: "Stan"
+      menu:
+        - text: "Lab: Stan Language Primer"
+          href: 07-A-Stan-Language.html
 
 output_dir: "."
 exclude: ["CONTRIBUT*.md","index.md","README.md","*.db"]
